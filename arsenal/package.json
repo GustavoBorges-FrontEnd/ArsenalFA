@@ -1,0 +1,15 @@
+{
+  "name": "arsenal",
+  "version": "1.0.0",
+  "description": "Arsenal Futebol Academy — gestão da escolinha (Node.js + SQLite/Turso, pronto para Vercel)",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings server.js",
+    "dev": "node --no-warnings --watch server.js",
+    "migrar": "node --no-warnings scripts/migrar-para-turso.js"
+  }
+}
